@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Studio Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Aesthetic Studio</h1>
+        <div class="stats" id="totalGen">ПАЛИТР СОЗДАНО: 0</div>
+    </header>
+
+    <div class="top-controls">
+        <div class="modes">
+            <button class="mode-btn active" data-mode="random">Random</button>
+            <button class="mode-btn" data-mode="mono">Mono</button>
+            <button class="mode-btn" data-mode="analogous">Analogous</button>
+        </div>
+        <div class="search-wrapper">
+            <input type="text" id="searchInput" class="search-box" placeholder="Введите цвет (синий, вишня, мята...)">
+            <button id="searchBtn" class="search-icon-btn">✨</button>
+        </div>
+    </div>
+
+    <div class="gradient-bar" id="gradBar" title="Скопировать CSS градиент"></div>
+
+    <div class="palette-container" id="palette"></div>
+
+    <div class="bottom-nav">
+        <button class="nav-btn" id="lockAllBtn" title="Залочить всё">🔒</button>
+        <button class="nav-btn" id="prevBtn">⬅</button>
+        <button class="generate-btn" id="genBtn">Сгенерировать (Space)</button>
+        <button class="nav-btn" id="nextBtn">➡</button>
+        <button class="nav-btn" id="unlockAllBtn" title="Разблокировать всё">🔓</button>
+    </div>
+
+    <div class="toast" id="toast">Скопировано!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
